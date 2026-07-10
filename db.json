@@ -1,0 +1,6 @@
+{
+  "tareas": [
+    { "id": 1, "texto": "Hacer la actividad 5" },
+    { "id": 2, "texto": "Subir los cambios a GitHub" }
+  ]
+}
