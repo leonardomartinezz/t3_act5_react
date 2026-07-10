@@ -8,4 +8,4 @@ c) La función useState sirve para crear una variable que el componente pueda re
 
 En mi super app: Usé en el componente ListaTareas al escribir const [completado, setCompletado] = useState(false), lo que me sirvió para guardar el dato de si las tareas estaban listas o no. Al presionar el botón, usamos setCompletado para cambiar ese valor, lo que automáticamente actualizó la pantalla para tachar el texto y poner el icono de la palomita verde.
 
-d) https://github.com/leonardomartinezz/t3_act5_react
+d) https://leonardomartinezz.github.io/t3_act5_react/
