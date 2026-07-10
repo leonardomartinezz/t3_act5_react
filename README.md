@@ -1,16 +1,11 @@
-# React + Vite
+a)State es la memoria interna de un componente. El propio componente es dueño de esta información y puede cambiarla. Cuando el estado cambia, React actualiza la pantalla.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Props: Son los datos que un componente "padre" le envía a un componente "hijo" (como si fueran los argumentos que le pasas a una función). Son de solo lectura, es decir, el componente hijo no puede modificarlos.
 
-Currently, two official plugins are available:
+b) Porque la key es como la matrícula o el número de identificación único de cada elemento para React. Le sirve para rastrear exactamente qué elementos de la lista se agregaron, cambiaron o se borraron. Sin la key, React se pierde y vuelve a dibujar toda la lista desde cero, lo cual hace que la aplicación sea lenta y pueda tener errores extraños al actualizar la pantalla.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+c) La función useState sirve para crear una variable que el componente pueda recordar y que React se quede "vigilando", nos da dos cosas: el valor actual y una función para modificarlo. Cuando modificas ese valor, React sabe que tiene que volver a dibujar ese pedazo de la pantalla con la nueva información.
 
-## React Compiler
+En mi super app: Usé en el componente ListaTareas al escribir const [completado, setCompletado] = useState(false), lo que me sirvió para guardar el dato de si las tareas estaban listas o no. Al presionar el botón, usamos setCompletado para cambiar ese valor, lo que automáticamente actualizó la pantalla para tachar el texto y poner el icono de la palomita verde.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+d) https://github.com/leonardomartinezz/t3_act5_react
